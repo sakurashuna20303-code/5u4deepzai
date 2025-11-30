@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Xe Tăng gay lọ</title>
+  <style>
+    html,body { height:100%; margin:0; background:#000; color:#fff; font-family:Arial,Helvetica,sans-serif; }
+    #container{ display:flex; flex-direction:column; height:100%; align-items:center; justify-content:center; }
+    #canvas-wrap{ width:100%; max-width:1200px; flex:1; display:flex; align-items:center; justify-content:center; }
+    canvas{ width:100%; height:auto; background:#111; border:2px solid #444; }
+    #loader{ margin:12px; }
+    #notice{ max-width:900px; font-size:14px; color:#ddd; margin:8px; text-align:center; }
+    a.btn{ display:inline-block; background:#28a745; color:#000; padding:8px 14px; border-radius:6px; text-decoration:none; font-weight:bold; margin:4px; }
+    .small{ font-size:13px; color:#bbb; }
+  </style>
+</head>
+<body>
+<div id="container">
+  <h2>Xe Tăng gay lọ — Web build (Responsive)</h2>
+  <div id="canvas-wrap">
+    <canvas id="game-canvas" width="1000" height="700"></canvas>
+  </div>
+  <div id="loader">Loading runtime... <span id="progress"></span></div>
+  <div id="notice">
+    <p>Ghi chú: file Python game (tank_4.0.py) đã kèm trong gói. Để chạy Pygame trong trình duyệt cần một build <strong>pygame-wasm / SDL</strong> (file <code>pygame.js</code> / <code>pygame.wasm</code>).</p>
+    <p class="small">Nếu bạn chưa có pygame-wasm, đọc README trong gói để biết cách tải hoặc bạn có thể host gói lên Netlify/GitHub Pages sau khi thêm file runtime.</p>
+    <p><a class="btn" id="run-btn" href="#" onclick="startGame(); return false;">Bắt đầu (thử)</a></p>
+  </div>
+</div>
+
+<script type="module" src="python_loader.js"></script>
+</body>
+</html>
